@@ -294,7 +294,7 @@
 
 #### [2017-11-29] Database added
 
-- [Full list of added CyanoBase genomes](https://gist.github.com/meso-cacase/a71ad0e29b1e64d6059eb7811ec9e316)
+- [Full list of added CyanoBase genomes](https://github.com/meso-cacase/GGGenome/wiki/CyanoBase)
 
 #### [2017-11-25] Database updated
 
