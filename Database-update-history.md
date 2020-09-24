@@ -1,0 +1,517 @@
+#### [2020-09-09] Database updated
+
+- [DDBJ 120.0 (Jun, 2020)](https://GGGenome.dbcls.jp/ddbj120/)
+
+#### [2020-08-11] Database updated
+
+- [RefSeq 201 (Jul, 2020)](https://GGGenome.dbcls.jp/refseq201/)
+- [TogoGenome from RefSeq 200 (May, 2020)](https://GGGenome.dbcls.jp/togogenome200/)
+
+#### [2020-07-15] Database updated
+
+- [GENCODE human release 34 (Apr, 2020)](https://GGGenome.dbcls.jp/GENCODE_34/)
+- [GENCODE mouse release M25 (Apr, 2020)](https://GGGenome.dbcls.jp/GENCODE_M25/)
+
+#### [2020-05-27] Database updated
+
+- [RefSeq 200 (May, 2020)](https://GGGenome.dbcls.jp/refseq200/)
+
+#### [2020-04-20] Database updated
+
+- [DDBJ 119.0 (Mar, 2020)](https://GGGenome.dbcls.jp/ddbj119/)
+
+#### [2020-04-01] Database updated
+
+- [TogoGenome from RefSeq 98 (Jan, 2020)](https://GGGenome.dbcls.jp/togogenome98/)
+
+#### [2020-03-30] Database added
+
+- [Human pre-spliced RNA, RefSeq curated on hg38.p12, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2003/)
+- [Human spliced RNA, RefSeq curated on hg38.p12, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_spliced_d3g2003/)
+- [Human pre-spliced RNA, RefSeq curated protein coding on hg38.p12, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_prespliced_d3g2003/)
+- [Human spliced RNA, RefSeq curated protein coding on hg38.p12, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_spliced_d3g2003/)
+- [Mouse pre-spliced RNA, RefSeq curated on mm10, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/mm10_RefSeqCurated_prespliced_d3g2003/)
+- [Mouse spliced RNA, RefSeq curated on mm10, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/mm10_RefSeqCurated_spliced_d3g2003/)
+- [Mouse pre-spliced RNA, RefSeq curated protein coding on mm10, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/mm10_RefSeqCuratedProtCoding_prespliced_d3g2003/)
+- [Mouse spliced RNA, RefSeq curated protein coding on mm10, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/mm10_RefSeqCuratedProtCoding_spliced_d3g2003/)
+- [Crab-eating macaque pre-spliced RNA, TRaC 20.03 on macFasRKS1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2003_prespliced_d3g2003/)
+- [Crab-eating macaque spliced RNA, TRaC 20.03 on macFasRKS1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2003_spliced_d3g2003/)
+- [Crab-eating macaque pre-spliced RNA, TRaC 20.03 protein coding on macFasRKS1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2003ProtCoding_prespliced_d3g2003/)
+- [Crab-eating macaque spliced RNA, TRaC 20.03 protein coding on macFasRKS1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2003ProtCoding_spliced_d3g2003/)
+- [Marmoset pre-spliced RNA, TRaC 20.03 on calJacRKC1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2003_prespliced_d3g2003/)
+- [Marmoset spliced RNA, TRaC 20.03 on calJacRKC1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2003_spliced_d3g2003/)
+- [Marmoset pre-spliced RNA, TRaC 20.03 protein coding on calJacRKC1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2003ProtCoding_prespliced_d3g2003/)
+- [Marmoset spliced RNA, TRaC 20.03 protein coding on calJacRKC1912, D3G 20.03 (Mar, 2020)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2003ProtCoding_spliced_d3g2003/)
+- [Human genome, GRCh38/hg38.p12 (Dec, 2017)](https://GGGenome.dbcls.jp/hg38.p12_d3g2003/)
+- [Mouse genome, GRCm38/mm10 (Jan, 2012)](https://GGGenome.dbcls.jp/mm10_d3g2003/)
+- [Crab-eating macaque genome, macFasRKS1912 (Dec, 2019)](https://GGGenome.dbcls.jp/macFasRKS1912_chrM_d3g2003/)
+- [Marmoset genome, calJacRKC1912 (Dec, 2019)](https://GGGenome.dbcls.jp/calJacRKC1912_chrM_d3g2003/)
+
+#### [2020-03-29] Database updated
+
+- [RefSeq 99 (Mar, 2020)](https://GGGenome.dbcls.jp/refseq99/)
+- [SARS-CoV-2 complete genomes from GenBank](https://GGGenome.dbcls.jp/SARS-CoV-2/)
+
+#### [2020-03-21] Database added
+
+- [GENCODE human release 30 (Apr, 2019)](https://GGGenome.dbcls.jp/GENCODE_30/)
+- [GENCODE human release 31 (Jul, 2019)](https://GGGenome.dbcls.jp/GENCODE_31/)
+- [GENCODE human release 33 (Jan, 2020)](https://GGGenome.dbcls.jp/GENCODE_33/)
+- [GENCODE mouse release M21 (Apr, 2019)](https://GGGenome.dbcls.jp/GENCODE_M21/)
+- [GENCODE mouse release M22 (Jul, 2019)](https://GGGenome.dbcls.jp/GENCODE_M22/)
+- [GENCODE mouse release M24 (Jan, 2020)](https://GGGenome.dbcls.jp/GENCODE_M24/)
+- [Human Japanese Reference Genome, JG1 (JG1.0.0beta) (Feb, 2019)](https://GGGenome.dbcls.jp/JG1/)
+- [SARS-CoV-2 complete genomes from GenBank](https://GGGenome.dbcls.jp/SARS-CoV-2/)
+
+#### [2020-03-21] Database updated
+
+- [RefSeq 98 (Jan, 2020)](https://GGGenome.dbcls.jp/refseq98/)
+- [TogoGenome from RefSeq 97 (Nov, 2019)](https://GGGenome.dbcls.jp/togogenome97/)
+
+#### [2020-03-18] Database updated
+
+- [DDBJ 118.0 (Jan, 2020)](https://GGGenome.dbcls.jp/ddbj118/)
+
+#### [2019-11-29] Database updated
+
+- [RefSeq 97 (Nov, 2019)](https://GGGenome.dbcls.jp/refseq97/)
+
+#### [2019-11-10] Database updated
+
+- [DDBJ 117.0 (Oct, 2019)](https://GGGenome.dbcls.jp/ddbj117/)
+- [TogoGenome from RefSeq 96 (Sep, 2019)](https://GGGenome.dbcls.jp/togogenome96/)
+
+#### [2019-09-25] Database updated
+
+- [RefSeq 96 (Sep, 2019)](https://GGGenome.dbcls.jp/refseq96/)
+
+#### [2019-07-31] Database updated
+
+- [RefSeq 95 (Jul, 2019)](https://GGGenome.dbcls.jp/refseq95/)
+
+#### [2019-07-30] Database updated
+
+- [DDBJ 116.0 (Jun, 2019)](https://GGGenome.dbcls.jp/ddbj116/)
+
+#### [2019-07-10] Database added
+
+- [Human pre-spliced RNA, RefSeq curated protein coding on hg38, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/hg38_refSeqCuratedProtCoding_prespliced_d3g1906/)
+- [Human spliced RNA, RefSeq curated protein coding on hg38, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/hg38_refSeqCuratedProtCoding_spliced_d3g1906/)
+- [Mouse pre-spliced RNA, RefSeq curated protein coding on mm10, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/mm10_refSeqCuratedProtCoding_prespliced_d3g1906/)
+- [Mouse spliced RNA, RefSeq curated protein coding on mm10, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/mm10_refSeqCuratedProtCoding_spliced_d3g1906/)
+- [Crab-eating macaque pre-spliced RNA, refGene on macFas5, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/macFas5_refGene_prespliced_d3g1906/)
+- [Crab-eating macaque spliced RNA, refGene on macFas5, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/macFas5_refGene_spliced_d3g1906/)
+- [Marmoset pre-spliced RNA, refGene on calJac3, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/calJac3_refGene_prespliced_d3g1906/)
+- [Marmoset spliced RNA, refGene on calJac3, D3G 19.06 (Jun, 2019)](https://GGGenome.dbcls.jp/calJac3_refGene_spliced_d3g1906/)
+
+#### [2019-06-06] Database updated
+
+- [RefSeq 94 (May, 2019)](https://GGGenome.dbcls.jp/refseq94/)
+
+#### [2019-04-03] Database updated
+
+- [RefSeq 93 (Mar, 2019)](https://GGGenome.dbcls.jp/refseq93/)
+
+#### [2019-02-25] Database updated
+
+- [TogoGenome from RefSeq 92 (Jan, 2019)](https://GGGenome.dbcls.jp/togogenome92/)
+
+#### [2019-01-22] Database updated
+
+- [RefSeq 92 (Jan, 2019)](https://GGGenome.dbcls.jp/refseq92/)
+- [TogoGenome from RefSeq 91 (Nov, 2018)](https://GGGenome.dbcls.jp/togogenome91/)
+
+#### [2019-01-09] Database updated
+
+- [DDBJ 115.0 (Dec, 2018)](https://GGGenome.dbcls.jp/ddbj115/)
+
+#### [2018-12-13] Database added
+
+- [Anopheles gambiae genome, AgamP4 (Apr, 2014)](https://GGGenome.dbcls.jp/AgamP4/)
+- [Aspergillus luchuensis str. RIB 2604 genome, AspL_2604](https://GGGenome.dbcls.jp/AspL_2604/)
+- [Aspergillus kawachii genome, IFO 4308 (Nov, 2011)](https://GGGenome.dbcls.jp/Akaw_assembly01/)
+- [Lactobacillus casei subsp. casei (ATCC 393) genome, ASM82905v1 (Aug, 2013)](https://GGGenome.dbcls.jp/ASM82905v1/)
+- [Glycyrrhiza uralensis genome, release 1 (Aug, 2016)](https://GGGenome.dbcls.jp/Gur1/)
+- [Glycine max genome, Wm82.a2.v1/v2.0](https://GGGenome.dbcls.jp/Gmax_Wm82.a2.v1/)
+
+#### [2018-12-13] Database added
+
+- [African clawed frog genome, Xenopus_laevis_v2/xenLae2 (Aug, 2016)](https://GGGenome.dbcls.jp/xenLae2/)
+- [Bison genome, Bison_UMD1.0/bisBis1 (Oct, 2014)](https://GGGenome.dbcls.jp/bisBis1/)
+- [Bonobo genome, MPI-EVA panpan1.1/panPan2 (Aug, 2015)](https://GGGenome.dbcls.jp/panPan2/)
+- [Brown kiwi genome, MPI-EVA AptMant0/aptMan1 (Jun, 2015)](https://GGGenome.dbcls.jp/aptMan1/)
+- [Cat genome, ICGSC Felis_catus_8.0/felCat8 (Nov, 2014)](https://GGGenome.dbcls.jp/felCat8/)
+- [Chicken genome, Gallus_gallus-5.0/galGal5 (Dec, 2015)](https://GGGenome.dbcls.jp/galGal5/)
+- [Chimpanzee genome, Pan_tro 3.0/panTro5 (May, 2016)](https://GGGenome.dbcls.jp/panTro5/)
+- [Chinese pangolin genome, M_pentadactyla-1.1.1/manPen1 (Aug, 2014)](https://GGGenome.dbcls.jp/manPen1/)
+- [Crab-eating macaque genome, Macaca_fascicularis_5.0/macFas5 (Jun, 2013)](https://GGGenome.dbcls.jp/macFas5/)
+- [Garter snake genome, Thanmnophis_sirtalis-6.0/thaSir1 (Jun, 2015)](https://GGGenome.dbcls.jp/thaSir1/)
+- [Golden eagle genome, aquChr-1.0.2/aquChr2 (Oct, 2014)](https://GGGenome.dbcls.jp/aquChr2/)
+- [Golden snub-nosed monkey genome, Rrox_v1/rhiRox1 (Oct, 2014)](https://GGGenome.dbcls.jp/rhiRox1/)
+- [Gorilla genome, GMSRT3/gorGor5 (Mar, 2016)](https://GGGenome.dbcls.jp/gorGor5/)
+- [Green monkey genome, Chlorocebus_sabeus 1.1/chlSab2 (Mar, 2014)](https://GGGenome.dbcls.jp/chlSab2/)
+- [Malayan flying lemur genome, G_variegatus-3.0.2/galVar1 (Jun, 2014)](https://GGGenome.dbcls.jp/galVar1/)
+- [Mouse lemur genome, Mouse lemur/micMur2 (May, 2015)](https://GGGenome.dbcls.jp/micMur2/)
+- [Orangutan genome, Susie_PABv2/ponAbe3 (Jan, 2018)](https://GGGenome.dbcls.jp/ponAbe3/)
+- [Pig genome, SGSC Sscrofa11.1/susScr11 (Feb, 2017)](https://GGGenome.dbcls.jp/susScr11/)
+- [Platypus genome, ASM227v2/ornAna2 (Feb, 2007)](https://GGGenome.dbcls.jp/ornAna2/)
+- [Proboscis monkey genome, Charlie1.0/nasLar1 (Nov, 2014)](https://GGGenome.dbcls.jp/nasLar1/)
+- [Rhesus genome, BCM Mmul_8.0.1/rheMac8 (Nov, 2015)](https://GGGenome.dbcls.jp/rheMac8/)
+- [Sheep genome, ISGC Oar_v4.0/oviAri4 (Nov, 2015)](https://GGGenome.dbcls.jp/oviAri4/)
+- [Tarsier genome, Tarsius_syrichta-2.0.1/tarSyr2 (Sep, 2013)](https://GGGenome.dbcls.jp/tarSyr2/)
+- [Tibetan frog genome, BGI_ZX_2015/nanPar1 (Mar, 2015)](https://GGGenome.dbcls.jp/nanPar1/)
+- [Turkey genome, TGC Turkey_5.0/melGal5 (Nov, 2014)](https://GGGenome.dbcls.jp/melGal5/)
+- [Xenopus tropicalis genome, JGI 9.1/xenTro9 (Jul, 2016)](https://GGGenome.dbcls.jp/xenTro9/)
+- [Ciona intestinalis genome, Kyoto KH/ci3 (Apr, 2011)](https://GGGenome.dbcls.jp/ci3/)
+- [A. gambiae genome, ICSAGA P3/anoGam3 (Nov, 2006)](https://GGGenome.dbcls.jp/anoGam3/)
+- [A. mellifera genome, Baylor HGSC Amel_3.0/apiMel3 (May, 2005)](https://GGGenome.dbcls.jp/apiMel3/)
+- [C. elegans genome, WS220/ce11 (Feb, 2013)](https://GGGenome.dbcls.jp/ce11/)
+
+#### [2018-11-21] Database updated
+
+- [RefSeq 91 (Nov, 2018)](http://GGGenome.dbcls.jp/refseq91/)
+
+#### [2018-10-15] Database updated
+
+- [TogoGenome from RefSeq 90 (Sep, 2018)](http://GGGenome.dbcls.jp/togogenome90/)
+
+#### [2018-10-10] Database updated
+
+- [DDBJ 114.0 (Sep, 2018)](http://GGGenome.dbcls.jp/ddbj114/)
+
+#### [2018-09-30] Database updated
+
+- [RefSeq human RNA release 90 (Sep, 2018)](http://GGGenome.dbcls.jp/hs_refseq90/)
+- [RefSeq mouse RNA release 90 (Sep, 2018)](http://GGGenome.dbcls.jp/mm_refseq90/)
+- [RefSeq rat RNA release 90 (Sep, 2018)](http://GGGenome.dbcls.jp/rn_refseq90/)
+
+#### [2018-09-23] Database updated
+
+- [RefSeq 90 (Sep, 2018)](http://GGGenome.dbcls.jp/refseq90/)
+
+#### [2018-09-01] Database added
+
+- [Aedes aegypti genome, AaegL5 (Jun, 2017)](http://GGGenome.dbcls.jp/AaegL5/)
+- [Aedes albopictus genome, AaloF1 (Nov, 2015)](http://GGGenome.dbcls.jp/AaloF1/)
+
+#### [2018-08-23] Database updated
+
+- [TogoGenome from RefSeq 89 (Jul, 2018)](http://GGGenome.dbcls.jp/togogenome89/)
+
+#### [2018-08-23] Database added
+
+- [Kluyveromyces marxianus genome, KM1777_03 (Oct, 2014)](http://GGGenome.dbcls.jp/KM1777_03/)
+- [Komagataella phaffii CBS 7435 genome, PicPas_Mar2011 (Oct, 2016)](http://GGGenome.dbcls.jp/PicPas_Mar2011/)
+
+#### [2018-08-14] Database added
+
+- [Human spliced mRNA, RefSeq 20170306 on hg38 (Apr. 2018)](http://GGGenome.dbcls.jp/hg38_ncbiRefSeqCurated_spliced_20180411/)
+- [Human unspliced mRNA, RefSeq 20170306 on hg38 (Apr. 2018)](http://GGGenome.dbcls.jp/hg38_ncbiRefSeqCurated_unspliced_20180411/)
+- [Human spliced mRNA, GENCODE27 20170925 on hg38 (Apr. 2018)](http://GGGenome.dbcls.jp/hg38_wgEncodeGencodeCompV27_spliced_20180411/)
+- [Human unspliced mRNA, GENCODE27 20170925 on hg38 (Apr. 2018)](http://GGGenome.dbcls.jp/hg38_wgEncodeGencodeCompV27_unspliced_20180411/)
+
+#### [2018-08-03] Database updated
+
+- [RefSeq 89 (Jul, 2018)](http://GGGenome.dbcls.jp/refseq89/)
+
+#### [2018-07-06] Database updated
+
+- DDBJ 113.0 (Jun, 2018)
+
+#### [2018-06-29] Database updated
+
+- [TogoGenome from RefSeq 88 (May, 2018)](http://GGGenome.dbcls.jp/togogenome88/)
+
+#### [2018-06-23] Database added
+
+- [Glycine max genome, v2.0 (Nov, 2015)](http://GGGenome.dbcls.jp/Soybn_V2.0/)
+- [Sorghum bicolor genome, NCBIv3 (Jun, 2017)](http://GGGenome.dbcls.jp/Sorbi3/)
+
+#### [2018-06-04] Database updated
+
+- [TogoGenome from RefSeq 87 (Mar, 2018)](http://GGGenome.dbcls.jp/togogenome87/)
+
+#### [2018-05-28] Database added
+
+- [Cow genome, Btau_4.6.1/bosTau7 (Oct, 2011)](http://GGGenome.dbcls.jp/bosTau7/)
+
+#### [2018-05-28] Database updated
+
+- [RefSeq 88 (May, 2018)](http://GGGenome.dbcls.jp/refseq88/)
+
+#### [2018-05-09] Database added
+
+- [Zebrafish genome, GRCz11/danRer11 (May, 2017)](http://GGGenome.dbcls.jp/danRer11/)
+- [Zebrafish genome, GRCz10/danRer10 (Sep, 2014)](http://GGGenome.dbcls.jp/danRer10/)
+
+#### [2018-04-19] Database updated
+
+- [GENCODE human release 28 (Apr, 2018)](http://GGGenome.dbcls.jp/GENCODE_28/)
+- [GENCODE mouse release M17 (Apr, 2018)](http://GGGenome.dbcls.jp/GENCODE_M17/)
+- DDBJ 112.0 (Apr, 2018)
+- [TogoGenome from RefSeq 86 (Jan, 2018)](http://GGGenome.dbcls.jp/togogenome86/)
+
+#### [2018-04-19] Database added
+
+- [Zea mays genome, AGPv4 (Mar, 2016)](http://GGGenome.dbcls.jp/AGPv4/)
+- [Cucurbita moschata (Rifu) genome, v1](http://GGGenome.dbcls.jp/Cmo_v1/)
+- [Capsicum annuum (Zunla-1) genome, release 2.0](http://GGGenome.dbcls.jp/Zunla-1_v2.0/)
+- [Capsicum annuum var. glabriusculum (Chiltepin) genome, release 2.0](http://GGGenome.dbcls.jp/Chiltepin_v2.0/)
+- [Cucumis melo genome, v3.6.1 (Jul, 2017)](http://GGGenome.dbcls.jp/CM3.6.1/)
+- [Solanum melongena genome, r2.5.1](http://GGGenome.dbcls.jp/SME_r2.5.1/)
+- [Cucumis sativus (Gy14) genome, v1](http://GGGenome.dbcls.jp/Csativus_Gy14/)
+- [Cucurbita pepo subsp. pepo (Zucchini) genome, v4.1](http://GGGenome.dbcls.jp/Cp4.1/)
+- [Citrullus lanatus subsp. vulgaris (Charleston Gray) genome, v1](http://GGGenome.dbcls.jp/WCG_v1/)
+- [Citrullus lanatus subsp. vulgaris (97103) genome, v1](http://GGGenome.dbcls.jp/W97103_v1/)
+- [Helianthus annuus genome, HanXRQr1.0 (Dec, 2015)](http://GGGenome.dbcls.jp/HanXRQr1.0/)
+- [Coffea canephora genome, v1.0](http://GGGenome.dbcls.jp/Ccanephora_1.0/)
+
+#### [2018-03-22] Database updated
+
+- [RefSeq 87 (Mar, 2018)](http://GGGenome.dbcls.jp/refseq87/)
+- [miRBase release 22, stem-loop microRNA sequences (Mar, 2018)](http://GGGenome.dbcls.jp/miRBase22/)
+- [miRBase release 22, mature microRNA sequences (Mar, 2018)](http://GGGenome.dbcls.jp/miRBase22mat/)
+
+#### [2018-01-26] Database updated
+
+- [RefSeq 86 (Jan, 2018)](http://GGGenome.dbcls.jp/refseq86/)
+
+#### [2017-12-30] Database updated
+
+- DDBJ 111.0 (Dec, 2017)
+
+#### [2017-12-22] Database updated
+
+- [TogoGenome from RefSeq 85 (Nov, 2017)](http://GGGenome.dbcls.jp/togogenome85/)
+
+#### [2017-12-15] Database updated
+
+- [GENCODE mouse release M16 (Dec, 2017)](http://GGGenome.dbcls.jp/GENCODE_M16/)
+
+#### [2017-12-11] Database added
+
+- [Daucus carota genome, v2.0](http://GGGenome.dbcls.jp/Dcarota_v2.0/)
+
+#### [2017-11-29] Database added
+
+- [Full list of added CyanoBase genomes](https://gist.github.com/meso-cacase/a71ad0e29b1e64d6059eb7811ec9e316)
+
+#### [2017-11-25] Database updated
+
+- [TogoGenome from RefSeq 84 (Sep, 2017)](http://GGGenome.dbcls.jp/togogenome84/)
+
+#### [2017-11-17] Database updated
+
+- [RefSeq 85 (Nov, 2017)](http://GGGenome.dbcls.jp/refseq85/)
+
+#### [2017-11-06] Database updated
+
+- DDBJ 110.0 (Sep, 2017)
+
+#### [2017-10-17] Database added
+
+- [Aspergillus oryzae (RIB40) genome, s01-m09-r03 (Oct, 2015)](http://GGGenome.dbcls.jp/A_oryzae_RIB40/)
+- [Actinidia chinensis genome](http://GGGenome.dbcls.jp/A_chinensis_Hongyang/)
+- [Torulaspora delbrueckii genome, ASM24337v1 (Feb, 2015)](http://GGGenome.dbcls.jp/ASM24337v1/)
+- [Athalia rosae genome, Aros_1.0 (Mar, 2013)](http://GGGenome.dbcls.jp/Aros_1.0/)
+- [Marchantia polymorpha genome JGI 3.1](http://GGGenome.dbcls.jp/Mpolymorpha_3.1/)
+
+#### [2017-10-17] Database added
+
+- [miRBase release 21, stem-loop microRNA sequences (Jun, 2014)](http://GGGenome.dbcls.jp/miRBase21/)
+- [miRBase release 21, mature microRNA sequences (Jun, 2014)](http://GGGenome.dbcls.jp/miRBase21mat/)
+
+#### [2017-10-17] Database updated
+
+- [GENCODE human release 27 (Aug, 2017)](http://GGGenome.dbcls.jp/GENCODE_27/)
+- [GENCODE mouse release M15 (Aug, 2017)](http://GGGenome.dbcls.jp/GENCODE_M15/)
+
+#### [2017-10-09] Database updated
+
+- [TogoGenome from RefSeq 83 (Jul, 2017)](http://GGGenome.dbcls.jp/togogenome83/)
+- [RefSeq 84 (Sep, 2017)](http://GGGenome.dbcls.jp/refseq84/)
+
+#### [2017-09-04] Database updated
+
+- [TogoGenome from RefSeq 82 (May, 2017)](http://GGGenome.dbcls.jp/togogenome82/)
+
+#### [2017-08-07] Database updated
+
+- [RefSeq 83 (Jul, 2017)](http://GGGenome.dbcls.jp/refseq83/)
+
+#### [2017-07-03] Database updated
+
+- DDBJ 109.0 (May, 2017)
+
+#### [2017-06-15] Database added
+
+- [Citrus clementina genome, v1.0](http://GGGenome.dbcls.jp/Cclementina_v1/)
+- [Citrus sinensis genome, v1.1](http://GGGenome.dbcls.jp/Csinensis_v1/)
+- [Solanum lycopersicum genome, SL3.00 (Feb, 2017)](http://GGGenome.dbcls.jp/SL3.0/)
+- [Solanum lycopersicum genome, SL2.40 (Jan, 2011)](http://GGGenome.dbcls.jp/SL2.4/)
+- [Cucumis melo genome, v3.5.1 (Oct, 2013)](http://GGGenome.dbcls.jp/CM3.5.1/)
+- [Cucumis sativus (PI183967) genome (Apr, 2013)](http://GGGenome.dbcls.jp/PI183967/)
+- [Cucumis sativus (Chinese long) genome, v2](http://GGGenome.dbcls.jp/ChineseLong_v2/)
+
+#### [2017-06-14] Database added
+
+- [Silkworm genome, SilkBase assembly (Nov, 2016)](http://GGGenome.dbcls.jp/Bomo_silkbase/)
+
+#### [2017-06-09] Database added
+
+- [GENCODE human release 26 (Mar, 2017)](http://GGGenome.dbcls.jp/GENCODE_26/)
+- [GENCODE mouse release M13 (Mar, 2017)](http://GGGenome.dbcls.jp/GENCODE_M13/)
+- [Human Japanese Reference Genome, JRGv2 (Jun, 2017)](http://GGGenome.dbcls.jp/JRGv2/)
+- [Decoy sequence of the Human Japanese Reference Genome, decoyJRGv2 (Jun, 2017)](http://GGGenome.dbcls.jp/decoyJRGv2/)
+
+#### [2017-05-18] Database updated
+
+- [RefSeq 82 (May, 2017)](http://GGGenome.dbcls.jp/refseq82/)
+
+#### [2017-05-10] Database updated
+
+- [TogoGenome from RefSeq 79 (Nov, 2016)](http://GGGenome.dbcls.jp/togogenome79/)
+
+#### [2017-04-20] Database updated
+
+- DDBJ 108.0 (Mar, 2017)
+
+#### [2017-03-24] Database updated
+
+- [RefSeq 81 (Mar, 2017)](http://GGGenome.dbcls.jp/refseq81/)
+
+#### [2017-02-17] Database updated
+
+- [RefSeq human RNA release 80 (Jan, 2017)](http://GGGenome.dbcls.jp/hs_refseq80/)
+- [RefSeq mouse RNA release 80 (Jan, 2017)](http://GGGenome.dbcls.jp/mm_refseq80/)
+- [RefSeq rat RNA release 80 (Jan, 2017)](http://GGGenome.dbcls.jp/rn_refseq80/)
+
+#### [2017-02-17] Database added
+
+- [Brassica rapa genome, v1.5 (May, 2013)](http://GGGenome.dbcls.jp/Brapa_v1.5/)
+
+#### [2017-02-01] Database updated
+
+- DDBJ 107.0 (Jan, 2017)
+
+#### [2017-01-20] Database added
+
+- [Mouse genome, MSMv3](http://GGGenome.dbcls.jp/MSMv3/)
+- [Mouse genome, JF1v2](http://GGGenome.dbcls.jp/JF1v2/)
+- [Ramazzottius variornatus (YOKOZUNA-1) genome (Sep, 2016)](http://GGGenome.dbcls.jp/YOKOZUNA-1/)
+- [Phaeodactylum tricornutum genome, ASM15095v2 (Feb, 2010)](http://GGGenome.dbcls.jp/ASM15095v2/)
+- [Thalassiosira pseudonana genome, ASM14940v2 (May, 2014)](http://GGGenome.dbcls.jp/ASM14940v2/)
+- [Ipomoea nil (Tokyo Kokei Standard; TKS) genome (Sep, 2016)](http://GGGenome.dbcls.jp/asagao/)
+- [Malus domestica genome, v1.0p (Aug, 2012)](http://GGGenome.dbcls.jp/malus_x_domestica_v1.0p/)
+- [Fragaria vesca genome, v2.0.a1 (Dec, 2014)](http://GGGenome.dbcls.jp/fragaria_vesca_v2.0.a1/)
+
+#### [2017-01-20] Database updated
+
+- [RefSeq 80 (Jan, 2017)](http://GGGenome.dbcls.jp/refseq80/)
+
+#### [2016-11-18] Database updated
+
+- [RefSeq 79 (Nov, 2016)](http://GGGenome.dbcls.jp/refseq79/)
+
+#### [2016-10-03] Database updated
+
+- DDBJ 106.0 (Sep, 2016)
+
+#### [2016-09-16] Database updated
+
+- RefSeq 78 (Sep, 2016)
+
+#### [2016-09-01] Database added
+
+- [Ichthyophthirius multifiliis macronuclear genome](http://GGGenome.dbcls.jp/img1/)
+- [Stylonychia lemnae macronuclear genome](http://GGGenome.dbcls.jp/stylo/)
+- [Oxytricha trifallax macronuclear genome](http://GGGenome.dbcls.jp/oxy/)
+- [Oxytricha trifallax micronuclear genome](http://GGGenome.dbcls.jp/oxymic/)
+- [Aspergillus nidulans (FGSC A4) genome, s10-m04-r06 (Apr, 2016)](http://GGGenome.dbcls.jp/A_nidulans_FGSC_A4/)
+- [Aspergillus fumigatus (Af293) genome, s03-m05-r06 (Apr, 2016)](http://GGGenome.dbcls.jp/A_fumigatus_Af293/)
+- [Candida glabrata (CBS138) genome, s02-m07-r08 (Jun, 2016)](http://GGGenome.dbcls.jp/C_glabrata_CBS138/)
+- [Candida albicans (SC5314) genome, Assembly 21, A21-s02-m09-r10 (Feb, 2016)](http://GGGenome.dbcls.jp/C_albicans_SC5314/)
+- [Penicillium marneffei (ATCC 18224) genome, JCVI-PMFA1-2.0 (Oct, 2008)](http://GGGenome.dbcls.jp/JCVI_PMFA1_2.0/)
+- [Coprinopsis cinerea (okayama7#130) genome, CC3 (Aug, 2014)](http://GGGenome.dbcls.jp/CC3/)
+
+#### [2016-08-30] Database added
+
+- [Human Japanese Reference Genome, JRGv1 (Aug, 2016)](http://GGGenome.dbcls.jp/JRGv1/)
+- [Decoy sequence of the Human Japanese Reference Genome, decoyJRGv1 (Aug, 2016)](http://GGGenome.dbcls.jp/decoyJRGv1/)
+
+#### [2016-07-14] Database updated
+
+- DDBJ 105.0 (Jun, 2016)
+
+#### [2016-07-12] Database updated
+
+- RefSeq 77 (Jul, 2016)
+
+#### [2016-06-13] Database added
+
+- [Nicotiana tabacum (BX) genome, Ntab-BX (2014)](http://GGGenome.dbcls.jp/BX/)
+- [Debaryomyces hansenii (CBS767) genome, ASM644v2 (Feb, 2015)](http://GGGenome.dbcls.jp/ASM644v2/)
+- [Kluyveromyces lactis genome, ASM251v1 (Feb, 2015)](http://GGGenome.dbcls.jp/ASM251v1/)
+- [Yarrowia lipolytica genome, ASM252v1 (May, 2012)](http://GGGenome.dbcls.jp/ASM252v1/)
+- [Fusarium graminearum genome, RR (Nov, 2014)](http://GGGenome.dbcls.jp/RR/)
+- [Rhodotorula toruloides (NP11) genome, RHOziaDV1.0 (Apr, 2013)](http://GGGenome.dbcls.jp/RHOziaDV1.0/)
+- [Tetrahymena thermophila genome (Jun, 2014)](http://GGGenome.dbcls.jp/Tetth/)
+- [Tetrahymena borealis genome (Oct, 2012)](http://GGGenome.dbcls.jp/Tetbo/)
+- [Tetrahymena elliotti genome (Oct, 2012)](http://GGGenome.dbcls.jp/Tetel/)
+- [Tetrahymena malaccensis genome (Oct, 2012)](http://GGGenome.dbcls.jp/Tetma/)
+
+#### [2016-05-26] Database updated
+
+- RefSeq 76 (May, 2016)
+
+#### [2016-04-27] Database updated
+
+- DDBJ 104.0 (Mar, 2016)
+
+#### [2016-03-18] Database added
+
+- [Golden hamster genome, MesAur1.0 (Mar, 2013)](http://GGGenome.dbcls.jp/MesAur1.0/)
+
+#### [2016-03-18] Database updated
+
+- RefSeq 75 (Mar, 2016)
+
+#### [2016-02-15] Database updated
+
+- [TogoGenome from RefSeq 74 (Jan, 2016)](http://GGGenome.dbcls.jp/togogenome74/)
+
+#### [2016-02-10] Database updated
+
+- TogoGenome from RefSeq 70 (May, 2015)
+
+#### [2016-01-28] Database updated
+
+- DDBJ 103.0 (Jan, 2016)
+
+#### [2016-01-25] Database updated
+
+- RefSeq 74 (Jan, 2016)
+
+#### [2015-11-24] Database added
+
+- [Magnaporthe oryzae (70-15) genome, MG8 (Sep, 2011)](http://GGGenome.dbcls.jp/MG8/)
+
+#### [2015-11-11] Database updated
+
+- DDBJ 102.0 (Sep, 2015)
+- RefSeq 73 (Nov, 2015)
+
+#### [2015-09-16] Database added
+
+- [Xenopus tropicalis genome, XenBase/JGI 9.0](http://GGGenome.dbcls.jp/Xentr9/)
+- [Xenopus laevis genome, XenBase/JGI 9.1](http://GGGenome.dbcls.jp/Xenla9/)
+- [Ciona intestinalis genome, KH (Jul, 2008)](http://GGGenome.dbcls.jp/KH/)
+- [Strongylocentrotus purpuratus genome, Spur_v3.1 (Jun, 2011)](http://GGGenome.dbcls.jp/Spur_v3.1/)
+- [Hydra genome, h7 (Aug, 2008)](http://GGGenome.dbcls.jp/h7/)
+- [Hydra genome, Hydra_RP_1.0 (Oct, 2009)](http://GGGenome.dbcls.jp/Hydra_RP_1.0/)
+- [Brassica napus genome, Genoscope v4.1 (Aug, 2014)](http://GGGenome.dbcls.jp/Brana_v4.1/)
+- [Lotus japonicus genome, build 3.0 (Aug, 2015)](http://GGGenome.dbcls.jp/lotus_r3.0/)
+- [Nicotiana benthamiana genome, v1.0.1 (Jul, 2014)](http://GGGenome.dbcls.jp/Niben_v1.0.1/)
+- [Vigna angularis genome, ver3 (Nov, 2011)](http://GGGenome.dbcls.jp/adzuki_ver3/)
+- [Raphanus sativus genome, RSA_r1.0 (May, 2014)](http://GGGenome.dbcls.jp/RSA_r1.0/)
+- [Populus trichocarpa genome, v3.0](http://GGGenome.dbcls.jp/Ptrichocarpa_v3.0/)
