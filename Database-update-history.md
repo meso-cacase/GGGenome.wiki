@@ -1,3 +1,7 @@
+#### [2020-11-02] Database added
+
+- [Paroedura picta genome, Ppicta_assembly_v1 (Mar, 2018)](https://GGGenome.dbcls.jp/GCA_003118565.1/)
+
 #### [2020-09-09] Database updated
 
 - [DDBJ 120.0 (Jun, 2020)](https://GGGenome.dbcls.jp/ddbj120/)
