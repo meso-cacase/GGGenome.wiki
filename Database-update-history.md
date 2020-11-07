@@ -1,3 +1,12 @@
+#### [2020-11-07] Database added
+
+- [Mouse genome, GRCm39/mm39 (Jun, 2020)](https://GGGenome.dbcls.jp/mm39/)
+
+#### [2020-11-07] Database updated
+
+- [RefSeq 202 (Sep, 2020)](https://GGGenome.dbcls.jp/refseq202/)
+- [TogoGenome from RefSeq 202 (Sep, 2020)](https://GGGenome.dbcls.jp/togogenome202/)
+
 #### [2020-11-02] Database added
 
 - [Paroedura picta genome, Ppicta_assembly_v1 (Mar, 2018)](https://GGGenome.dbcls.jp/GCA_003118565.1/)
