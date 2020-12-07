@@ -1,3 +1,7 @@
+#### [2020-12-07] Database updated
+
+- [RefSeq 203 (Nov, 2020)](https://GGGenome.dbcls.jp/refseq203/)
+
 #### [2020-11-07] Database added
 
 - [Mouse genome, GRCm39/mm39 (Jun, 2020)](https://GGGenome.dbcls.jp/mm39/)
