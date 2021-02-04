@@ -1,4 +1,32 @@
-#### [2021-02-07] Database updated
+#### [2021-02-04] Database added
+
+- [Human pre-spliced RNA, RefSeq curated on hg38.p12, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2101/)
+- [Human spliced RNA, RefSeq curated on hg38.p12, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_spliced_d3g2101/)
+- [Human pre-spliced RNA, RefSeq curated protein coding on hg38.p12, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_prespliced_d3g2101/)
+- [Human spliced RNA, RefSeq curated protein coding on hg38.p12, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_spliced_d3g2101/)
+- [Mouse pre-spliced RNA, RefSeq curated on mm10, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/mm10_RefSeqCurated_prespliced_d3g2101/)
+- [Mouse spliced RNA, RefSeq curated on mm10, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/mm10_RefSeqCurated_spliced_d3g2101/)
+- [Mouse pre-spliced RNA, RefSeq curated protein coding on mm10, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/mm10_RefSeqCuratedProtCoding_prespliced_d3g2101/)
+- [Mouse spliced RNA, RefSeq curated protein coding on mm10, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/mm10_RefSeqCuratedProtCoding_spliced_d3g2101/)
+- [Rat pre-spliced RNA, RefSeq curated on rn6, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/rn6_RefSeqCurated_prespliced_d3g2101/)
+- [Rat spliced RNA, RefSeq curated on rn6, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/rn6_RefSeqCurated_spliced_d3g2101/)
+- [Rat pre-spliced RNA, RefSeq curated protein coding on rn6, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/rn6_RefSeqCuratedProtCoding_prespliced_d3g2101/)
+- [Rat spliced RNA, RefSeq curated protein coding on rn6, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/rn6_RefSeqCuratedProtCoding_spliced_d3g2101/)
+- [Crab-eating macaque pre-spliced RNA, TRaC 21.01 on macFasRKS1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2101_prespliced_d3g2101/)
+- [Crab-eating macaque spliced RNA, TRaC 21.01 on macFasRKS1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2101_spliced_d3g2101/)
+- [Crab-eating macaque pre-spliced RNA, TRaC 21.01 protein coding on macFasRKS1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2101ProtCoding_prespliced_d3g2101/)
+- [Crab-eating macaque spliced RNA, TRaC 21.01 protein coding on macFasRKS1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/macFasRKS1912_Trac2101ProtCoding_spliced_d3g2101/)
+- [Marmoset pre-spliced RNA, TRaC 21.01 on calJacRKC1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2101_prespliced_d3g2101/)
+- [Marmoset spliced RNA, TRaC 21.01 on calJacRKC1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2101_spliced_d3g2101/)
+- [Marmoset pre-spliced RNA, TRaC 21.01 protein coding on calJacRKC1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2101ProtCoding_prespliced_d3g2101/)
+- [Marmoset spliced RNA, TRaC 21.01 protein coding on calJacRKC1912, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/calJacRKC1912_Trac2101ProtCoding_spliced_d3g2101/)
+- [Human genome, GRCh38/hg38.p12 (Dec, 2017)](https://GGGenome.dbcls.jp/hg38.p12_d3g2101/)
+- [Mouse genome, GRCm38/mm10 (Jan, 2012)](https://GGGenome.dbcls.jp/mm10_d3g2101/)
+- [Rat genome, RGSC Rnor_6.0/rn6 (Jul, 2014)](https://GGGenome.dbcls.jp/rn6_d3g2101/)
+- [Crab-eating macaque genome, macFasRKS1912 (Dec, 2019)](https://GGGenome.dbcls.jp/macFasRKS1912_chrM_d3g2101/)
+- [Marmoset genome, calJacRKC1912 (Dec, 2019)](https://GGGenome.dbcls.jp/calJacRKC1912_chrM_d3g2101/)
+
+#### [2021-02-04] Database updated
 
 - [RefSeq 204 (Jan, 2021)](https://GGGenome.dbcls.jp/refseq204/)
 
