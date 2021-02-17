@@ -1,3 +1,14 @@
+#### [2021-02-17] Database added
+
+- [Aspergillus terreus w25 genome, ASM274985v1 (Nov, 2017)](https://GGGenome.dbcls.jp/GCA_002749855.1/)
+- [Curvularia geniculata W3 genome, ASM298223v1 (Mar, 2018)](https://GGGenome.dbcls.jp/GCA_002982235.1/)
+- [Bicyclus anynana genome, Bicyclus_anynana_v1.2 (Jan, 2018)](https://GGGenome.dbcls.jp/GCF_900239965.1/)
+- [Takifugu rubripes genome, fTakRub1.2 (Jun, 2019)](https://GGGenome.dbcls.jp/GCF_901000725.2/)
+
+#### [2021-02-17] Database updated
+
+- [GENCODE human release 36 (Oct, 2020)](https://GGGenome.dbcls.jp/GENCODE_36/)
+
 #### [2021-02-04] Database added
 
 - [Human pre-spliced RNA, RefSeq curated on hg38.p12, D3G 21.01 (Jan, 2021)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2101/)
