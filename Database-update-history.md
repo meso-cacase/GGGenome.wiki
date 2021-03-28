@@ -1,3 +1,10 @@
+#### [2021-03-28] Database updated
+
+- [DDBJ 122.0 (Jan, 2021)](https://GGGenome.dbcls.jp/ddbj122/)
+- [TogoGenome from RefSeq 204 (Jan, 2021)](https://GGGenome.dbcls.jp/togogenome204/)
+- [GENCODE human release 37 (Feb, 2021)](https://GGGenome.dbcls.jp/GENCODE_37/)
+- [GENCODE mouse release M26 (Feb, 2021)](https://GGGenome.dbcls.jp/GENCODE_M26/)
+
 #### [2021-02-17] Database added
 
 - [Aspergillus terreus w25 genome, ASM274985v1 (Nov, 2017)](https://GGGenome.dbcls.jp/GCA_002749855.1/)
