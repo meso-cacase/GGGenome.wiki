@@ -1,4 +1,4 @@
-#### [2021-03-28] Database updated
+#### [2021-04-22] Database updated
 
 - [TogoGenome from RefSeq 205 (Mar, 2021)](https://GGGenome.dbcls.jp/togogenome205/)
 
