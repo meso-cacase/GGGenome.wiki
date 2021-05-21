@@ -8,6 +8,11 @@
 
 #### Update history:
 
+[2021-05-21]
+
+- Update SARS-CoV-2 complete genomes, GenBank 2021/5/4 (223701 entries)  
+[https://GGGenome.dbcls.jp/SARS-CoV-2-20210504/](https://GGGenome.dbcls.jp/SARS-CoV-2-20210504/)
+
 [2021-04-22]
 
 - Update SARS-CoV-2 complete genomes, GenBank 2021/4/13 (117826 entries)  
