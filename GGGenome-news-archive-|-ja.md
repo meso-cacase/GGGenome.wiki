@@ -1,3 +1,5 @@
+**GGGenome** (https://GGGenome.dbcls.jp/) の過去の新着情報です。
+
 | 更新日      | 内容 |
 | :--------- | :--- |
 | 2021-08-16 | RefSeq rel. 207 (Jul, 2021) に更新 |
@@ -132,3 +134,8 @@
 | 2012-07-26 | マウスゲノムを追加 |
 | 2012-07-25 | RefSeq rel. 54 (Jul, 2012) に更新 |
 | 2012-07-04 | ゲゲゲノムのテストサイトを構築 |
+
+Copyright &copy; 2012-2021 Yuki Naito
+ ([@meso_cacase](https://twitter.com/meso_cacase)) at  
+Database Center for Life Science ([DBCLS](https://dbcls.rois.ac.jp/)), Japan.  
+Licensed under Creative Commons Attribution 4.0 International License ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)).
