@@ -9,7 +9,7 @@
 | 2021-03-28 | GENCODE ヒト 37 (Feb, 2021) および マウス M26 (Feb, 2021) に更新 |
 | 2021-03-28 | DDBJ rel. 122.0 (Jan, 2021) に更新 |
 | 2021-02-17 | GENCODE ヒト 36 (Oct, 2020) に更新 |
-| 2021-02-04 | 理研のpre-spliced &amp; spliced RNAデータベース [D3G 21.01](https://d3g.riken.jp/release/21.01/) (Jan, 2021) に更新 |
+| 2021-02-04 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 21.01](https://d3g.riken.jp/release/21.01/) (Jan, 2021) に更新 |
 | 2021-02-04 | RefSeq rel. 204 (Jan, 2021) に更新 |
 | 2020-12-07 | RefSeq rel. 203 (Nov, 2020) に更新 |
 | 2020-11-07 | マウスゲノム GRCm39/mm39 (Jun, 2020) を追加 |
@@ -19,7 +19,7 @@
 | 2020-07-15 | GENCODE ヒト 34 (Apr, 2020) および マウス M25 (Apr, 2020) に更新 |
 | 2020-05-27 | RefSeq rel. 200 (May, 2020) に更新 |
 | 2020-04-20 | DDBJ rel. 119.0 (Mar, 2020) に更新 |
-| 2020-03-30 | 理研の公開するpre-spliced &amp; spliced RNAのデータベース [D3G 20.03](https://d3g.riken.jp/release/20.03/) を追加 |
+| 2020-03-30 | 理研の公開するpre-spliced &amp; spliced RNAのデータベース<br>[D3G 20.03](https://d3g.riken.jp/release/20.03/) を追加 |
 | 2020-03-29 | RefSeq rel. 99 (Mar, 2020) に更新 |
 | 2020-03-21 | 新型コロナウイルス SARS-CoV-2 ゲノムを追加 - [コロナ更新情報](https://github.com/meso-cacase/GGGenome/wiki/SARS-CoV-2) |
 | 2020-03-21 | 日本人基準ゲノム配列 JG1 を追加 |
@@ -33,7 +33,7 @@
 | 2019-07-30 | DDBJ rel. 116.0 (Jun, 2019) に更新 |
 | 2019-06-06 | RefSeq rel. 94 (May, 2019) に更新 |
 | 2019-04-03 | RefSeq rel. 93 (Mar, 2019) に更新 |
-| 2019-03-06 | ギャップを許容せずミスマッチのみ許容して検索するnogapオプションを追加 |
+| 2019-03-06 | ギャップを許容せずミスマッチのみ許容して検索する<br>nogapオプションを追加 |
 | 2019-01-22 | RefSeq rel. 92 (Jan, 2019) に更新 |
 | 2019-01-09 | DDBJ rel. 115.0 (Dec, 2018) に更新 |
 | 2018-12-13 | TXT, CSV, JSON出力に、アライメント情報やミスマッチ塩基数などを追加 |
@@ -103,7 +103,7 @@
 | 2015-01-13 | RefSeq rel. 69 (Jan, 2015) に更新 |
 | 2014-11-23 | RefSeq rel. 68 (Nov, 2014) に更新 |
 | 2014-10-28 | アフリカツメガエル、分裂酵母のゲノムを追加 |
-| 2014-10-01 | 検索結果はHTML, TXT, JSONに加えCSV, BED, GFF形式の出力にも新たに対応 |
+| 2014-10-01 | 検索結果はHTML, TXT, JSONに加え<br>CSV, BED, GFF形式の出力にも新たに対応 |
 | 2014-10-01 | N, R, Yなどのあいまいな塩基を含む配列の検索に対応 |
 | 2014-07-17 | マーモセットのゲノムを追加 |
 | 2014-07-17 | RefSeq rel. 66 (Jul, 2014) に更新 |
@@ -118,7 +118,7 @@
 | 2013-09-20 | RefSeq rel. 61 (Sep, 2013) に更新 |
 | 2013-08-19 | 活用事例：[Googleスプレッドシート上で配列検索](https://docs.google.com/spreadsheet/ccc?key=0AqoKv30zqpDbdHJpSFI1SzJOZmxjVkYzUXByMFhrWWc&usp=sharing) ができます |
 | 2013-07-28 | RefSeq rel. 60 (Jul, 2013) に更新 |
-| 2013-05-28 | ニワトリ、ツメガエル、ゼブラフィッシュ、ホヤ、シロイヌナズナのゲノムを追加 |
+| 2013-05-28 | ニワトリ、ツメガエル、ゼブラフィッシュ、<br>ホヤ、シロイヌナズナのゲノムを追加 |
 | 2013-05-21 | DDBJ rel. 92.0 (Feb, 2013) に更新 |
 | 2013-05-07 | RefSeq rel. 59 (May, 2013) に更新 |
 | 2013-03-28 | RefSeq rel. 58 (Mar, 2013) に更新 |
