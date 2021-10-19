@@ -1,3 +1,9 @@
+#### [2021-10-19] Database added
+
+- [Paroedura picta genome, Ppicta_v2.0 (Sep, 2021)](https://GGGenome.dbcls.jp/GCA_003118565.2/)
+- [Xenopus laevis genome, XenBase/NCBI 9.2](https://GGGenome.dbcls.jp/Xenla9.2/)
+- [Xenopus tropicalis genome, XenBase/UCB 10.0](https://GGGenome.dbcls.jp/Xentr10.0/)
+
 #### [2021-08-16] Database updated
 
 - [RefSeq 207 (Jul, 2021)](https://GGGenome.dbcls.jp/refseq207/)
