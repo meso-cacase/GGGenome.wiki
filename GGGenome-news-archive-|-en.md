@@ -2,6 +2,9 @@
 
 | Date | News |
 | :--- | :--- |
+| 2022-04-06 | Database updated to RefSeq rel. 210 (Jan, 2022). |
+| 2022-04-06 | Database updated to RefSeq rel. 209 (Nov, 2021). |
+| 2022-04-06 | Database updated to RefSeq rel. 208 (Sep, 2021). |
 | 2021-08-16 | Database updated to RefSeq rel. 207 (Jul, 2021). |
 | 2021-06-08 | Database updated to RefSeq rel. 206 (May, 2021). |
 | 2021-05-10 | The new logo for GGGenome is out. |
