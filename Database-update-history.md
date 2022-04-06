@@ -1,3 +1,9 @@
+#### [2022-04-06] Database updated
+
+- [RefSeq 208 (Sep, 2021)](https://GGGenome.dbcls.jp/refseq208/)
+- [RefSeq 209 (Nov, 2021)](https://GGGenome.dbcls.jp/refseq209/)
+- [RefSeq 210 (Jan, 2022)](https://GGGenome.dbcls.jp/refseq210/)
+
 #### [2021-10-19] Database added
 
 - [Paroedura picta genome, Ppicta_v2.0 (Sep, 2021)](https://GGGenome.dbcls.jp/GCA_003118565.2/)
