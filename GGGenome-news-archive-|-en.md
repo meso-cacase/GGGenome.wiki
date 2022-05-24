@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2022-05-24 | Database updated to DDBJ rel. 125.0 (Dec, 2021). |
 | 2022-04-12 | Database updated to RIKEN [D3G 22.02](https://d3g.riken.jp/release/22.02/) (Feb, 2022). |
 | 2022-04-06 | Database updated to RefSeq rel. 210 (Jan, 2022). |
 | 2022-04-06 | Database updated to RefSeq rel. 209 (Nov, 2021). |
