@@ -2,6 +2,8 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2022-06-03 | RefSeq rel. 212 (May, 2022) に更新 |
+| 2022-06-03 | RefSeq rel. 211 (Mar, 2022) に更新 |
 | 2022-05-24 | DDBJ rel. 125.0 (Dec, 2021) に更新 |
 | 2022-04-12 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 22.02](https://d3g.riken.jp/release/22.02/) (Feb, 2022) に更新 |
 | 2022-04-06 | RefSeq rel. 210 (Jan, 2022) に更新 |
