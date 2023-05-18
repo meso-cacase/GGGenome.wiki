@@ -2,6 +2,8 @@
 
 | Date | News |
 | :--- | :--- |
+| 2023-05-18 | Database updated to RefSeq rel. 218 (May, 2023). |
+| 2023-05-18 | Database updated to RefSeq rel. 217 (Mar, 2023). |
 | 2023-03-17 | Database updated to RefSeq rel. 216 (Jan, 2023). |
 | 2022-12-28 | Database updated to RefSeq rel. 215 (Nov, 2022). |
 | 2022-10-27 | Database updated to RefSeq rel. 214 (Sep, 2022). |
