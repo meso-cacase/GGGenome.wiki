@@ -1,3 +1,7 @@
+#### [2023-08-24] Database updated
+
+- [RefSeq 219 (Jul, 2023)](https://GGGenome.dbcls.jp/refseq219/)
+
 #### [2023-05-18] Database updated
 
 - [RefSeq 217 (Mar, 2023)](https://GGGenome.dbcls.jp/refseq217/)
