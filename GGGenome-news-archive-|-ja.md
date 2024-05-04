@@ -2,12 +2,15 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2024-05-04 | RefSeq rel. 223 (Mar, 2024) に更新 |
+| 2024-05-04 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 24.03](https://d3g.riken.jp/release/24.03/) (Mar, 2024) に更新 |
 | 2024-03-25 | RefSeq rel. 222 (Jan, 2024) に更新 |
 | 2023-12-31 | RefSeq rel. 221 (Nov, 2023) に更新 |
 | 2023-10-05 | RefSeq rel. 220 (Sep, 2023) に更新 |
 | 2023-08-24 | RefSeq rel. 219 (Jul, 2023) に更新 |
 | 2023-05-18 | RefSeq rel. 218 (May, 2023) に更新 |
 | 2023-05-18 | RefSeq rel. 217 (Mar, 2023) に更新 |
+| 2023-03-31 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 23.02](https://d3g.riken.jp/release/23.02/) (Feb, 2023) に更新 |
 | 2023-03-17 | RefSeq rel. 216 (Jan, 2023) に更新 |
 | 2022-12-28 | RefSeq rel. 215 (Nov, 2022) に更新 |
 | 2022-10-27 | RefSeq rel. 214 (Sep, 2022) に更新 |
