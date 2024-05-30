@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2024-05-30 | Database updated to RefSeq rel. 224 (May, 2024). |
 | 2024-05-04 | Database updated to RefSeq rel. 223 (Mar, 2024). |
 | 2024-05-04 | Database updated to RIKEN [D3G 24.03](https://d3g.riken.jp/release/24.03/) (Mar, 2024). |
 | 2024-03-25 | Database updated to RefSeq rel. 222 (Jan, 2024). |
