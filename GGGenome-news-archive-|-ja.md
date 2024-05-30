@@ -2,6 +2,7 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2024-05-30 | RefSeq rel. 224 (May, 2024) に更新 |
 | 2024-05-04 | RefSeq rel. 223 (Mar, 2024) に更新 |
 | 2024-05-04 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 24.03](https://d3g.riken.jp/release/24.03/) (Mar, 2024) に更新 |
 | 2024-03-25 | RefSeq rel. 222 (Jan, 2024) に更新 |
