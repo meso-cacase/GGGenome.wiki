@@ -1,3 +1,7 @@
+#### [2024-05-31] Database added
+
+- [Human genome, T2T-CHM13v2.0 (Jan, 2022)](https://GGGenome.dbcls.jp/T2T-CHM13v2.0/)
+
 #### [2024-05-31] Database updated
 
 - [DDBJ 133.0 (Dec, 2023)](https://GGGenome.dbcls.jp/ddbj133/)
