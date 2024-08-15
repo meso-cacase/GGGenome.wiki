@@ -1,3 +1,7 @@
+#### [2024-08-15] Database updated
+
+- [RefSeq 225 (Jul, 2024)](https://GGGenome.dbcls.jp/refseq225/)
+
 #### [2024-05-31] Database added
 
 - [Human genome, T2T-CHM13v2.0 (Jan, 2022)](https://GGGenome.dbcls.jp/T2T-CHM13v2.0/)
