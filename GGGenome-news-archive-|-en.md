@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2024-08-19 | Database updated to DDBJ rel. 134.0 (Mar, 2024). |
 | 2024-08-15 | Database updated to RefSeq rel. 225 (Jul, 2024). |
 | 2024-05-31 | Human genome T2T-CHM13v2.0 (Jan, 2022) is available. |
 | 2024-05-31 | Database updated to DDBJ rel. 133.0 (Dec, 2023). |
