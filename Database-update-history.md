@@ -1,6 +1,8 @@
 #### [2024-08-19] Database updated
 
 - [DDBJ 134.0 (Mar, 2024)](https://GGGenome.dbcls.jp/ddbj134/)
+- [GENCODE human release 46 (May, 2024)](https://GGGenome.dbcls.jp/GENCODE_46/)
+- [GENCODE mouse release M35 (May, 2024)](https://GGGenome.dbcls.jp/GENCODE_M35/)
 
 #### [2024-08-15] Database updated
 
