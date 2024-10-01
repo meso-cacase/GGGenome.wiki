@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2024-10-01 | Database updated to RefSeq rel. 226 (Sep, 2024). |
 | 2024-08-19 | Databases updated to GENCODE human 46 (May, 2024) and mouse M35 (May, 2024). |
 | 2024-08-19 | Database updated to DDBJ rel. 134.0 (Mar, 2024). |
 | 2024-08-15 | Database updated to RefSeq rel. 225 (Jul, 2024). |
