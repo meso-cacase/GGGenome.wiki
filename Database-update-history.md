@@ -1,3 +1,7 @@
+#### [2024-10-01] Database updated
+
+- [RefSeq 226 (Sep, 2024)](https://GGGenome.dbcls.jp/refseq226/)
+
 #### [2024-08-19] Database updated
 
 - [DDBJ 134.0 (Mar, 2024)](https://GGGenome.dbcls.jp/ddbj134/)
