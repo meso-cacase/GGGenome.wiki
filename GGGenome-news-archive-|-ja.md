@@ -2,6 +2,9 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2025-04-11 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 25.03](https://d3g.riken.jp/release/25.03/) (Mar, 2025) に更新 |
+| 2025-04-07 | GENCODE ヒト 47 (Oct, 2024) および マウス M36 (Oct, 2024) に更新 |
+| 2025-04-07 | RefSeq rel. 229 (Mar, 2025) に更新 |
 | 2025-01-28 | RefSeq rel. 228 (Jan, 2025) に更新 |
 | 2024-12-27 | RefSeq rel. 227 (Nov, 2024) に更新 |
 | 2024-10-01 | RefSeq rel. 226 (Sep, 2024) に更新 |
