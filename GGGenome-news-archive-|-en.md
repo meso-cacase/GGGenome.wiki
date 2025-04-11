@@ -2,6 +2,9 @@
 
 | Date | News |
 | :--- | :--- |
+| 2025-04-11 | Database updated to RIKEN [D3G 25.03](https://d3g.riken.jp/release/25.03/) (Mar, 2025). |
+| 2025-04-07 | Databases updated to GENCODE human 47 (Oct, 2024) and mouse M36 (Oct, 2024). |
+| 2025-04-07 | Database updated to RefSeq rel. 229 (Mar, 2025). |
 | 2025-01-28 | Database updated to RefSeq rel. 228 (Jan, 2025). |
 | 2024-12-27 | Database updated to RefSeq rel. 227 (Nov, 2024). |
 | 2024-10-01 | Database updated to RefSeq rel. 226 (Sep, 2024). |
