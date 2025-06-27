@@ -1,3 +1,7 @@
+#### [2025-06-27] Database updated
+
+- [RefSeq 230 (May, 2025)](https://GGGenome.dbcls.jp/refseq230/)
+
 #### [2025-04-11] Database added
 
 - [Human pre-spliced RNA, RefSeq curated on GRCh38/hg38.p14, D3G 25.03 (Mar, 2025)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2503/)
