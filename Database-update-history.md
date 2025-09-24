@@ -1,3 +1,7 @@
+#### [2025-09-24] Database updated
+
+- [DDBJ 138.0 (Jun, 2025)](https://GGGenome.dbcls.jp/ddbj135/)
+
 #### [2025-07-24] Database updated
 
 - [RefSeq 231 (Jul, 2025)](https://GGGenome.dbcls.jp/refseq231/)
