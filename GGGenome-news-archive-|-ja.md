@@ -2,6 +2,7 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2025-09-24 | DDBJ rel. 138.0 (Jun, 2025) に更新 |
 | 2025-07-24 | RefSeq rel. 231 (Jul, 2025) に更新 |
 | 2025-06-27 | RefSeq rel. 230 (May, 2025) に更新 |
 | 2025-04-11 | 理研のpre-spliced &amp; spliced RNAデータベース<br>[D3G 25.03](https://d3g.riken.jp/release/25.03/) (Mar, 2025) に更新 |
