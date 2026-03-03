@@ -1,3 +1,10 @@
+#### [2026-03-03] Database updated
+
+- [DDBJ 139.0 (Sep, 2025)](https://GGGenome.dbcls.jp/ddbj139/)
+- [GENCODE human release 49 (Sep, 2025)](https://GGGenome.dbcls.jp/GENCODE_49/)
+- [GENCODE mouse release M38 (Sep, 2025)](https://GGGenome.dbcls.jp/GENCODE_M38/)
+- [RefSeq 233 (Jan, 2026)](https://GGGenome.dbcls.jp/refseq233/)
+
 #### [2025-10-07] Database updated
 
 - [RefSeq 232 (Sep, 2025)](https://GGGenome.dbcls.jp/refseq232/)
