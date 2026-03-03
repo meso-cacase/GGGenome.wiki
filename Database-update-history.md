@@ -4,7 +4,7 @@
 
 #### [2025-09-24] Database updated
 
-- [DDBJ 138.0 (Jun, 2025)](https://GGGenome.dbcls.jp/ddbj135/)
+- [DDBJ 138.0 (Jun, 2025)](https://GGGenome.dbcls.jp/ddbj138/)
 
 #### [2025-07-24] Database updated
 
