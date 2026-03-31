@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2026-03-31 | Database updated to [D3G 26.03](https://data.d3g.io/release/26.03/) (Mar, 2026). |
 | 2026-03-03 | Database updated to RefSeq rel. 233 (Jan, 2026). |
 | 2026-03-03 | Databases updated to GENCODE human 49 (Sep, 2025) and mouse M38 (Sep, 2025). |
 | 2026-03-03 | Database updated to DDBJ rel. 139.0 (Sep, 2025). |
