@@ -2,6 +2,7 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+| 2026-03-31 | pre-spliced &amp; spliced RNAデータベース<br>[D3G 26.03](https://data.d3g.io/release/26.03/) (Mar, 2026) に更新 |
 | 2026-03-03 | RefSeq rel. 233 (Jan, 2026) に更新 |
 | 2026-03-03 | GENCODE ヒト 49 (Sep, 2025) および マウス M38 (Sep, 2025) に更新 |
 | 2026-03-03 | DDBJ rel. 139.0 (Sep, 2025) に更新 |
