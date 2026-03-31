@@ -1,3 +1,33 @@
+#### [2026-03-31] Database added
+
+- [Human pre-spliced RNA, RefSeq curated on GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2603/)
+- [Human spliced RNA, RefSeq curated on GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_spliced_d3g2603/)
+- [Human pre-spliced RNA, RefSeq curated protein coding on GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_prespliced_d3g2603/)
+- [Human spliced RNA, RefSeq curated protein coding on GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38_RefSeqCuratedProtCoding_spliced_d3g2603/)
+- [Mouse pre-spliced RNA, RefSeq curated on GRCm39/mm39, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mm39_RefSeqCurated_prespliced_d3g2603/)
+- [Mouse spliced RNA, RefSeq curated on GRCm39/mm39, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mm39_RefSeqCurated_spliced_d3g2603/)
+- [Mouse pre-spliced RNA, RefSeq curated protein coding on GRCm39/mm39, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mm39_RefSeqCuratedProtCoding_prespliced_d3g2603/)
+- [Mouse spliced RNA, RefSeq curated protein coding on GRCm39/mm39, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mm39_RefSeqCuratedProtCoding_spliced_d3g2603/)
+- [Rat pre-spliced RNA, RefSeq curated on GRCr8, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/GRCr8_RefSeqCurated_prespliced_d3g2603/)
+- [Rat spliced RNA, RefSeq curated on GRCr8, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/GRCr8_RefSeqCurated_spliced_d3g2603/)
+- [Rat pre-spliced RNA, RefSeq curated protein coding on GRCr8, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/GRCr8_RefSeqCuratedProtCoding_prespliced_d3g2603/)
+- [Rat spliced RNA, RefSeq curated protein coding on GRCr8, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/GRCr8_RefSeqCuratedProtCoding_spliced_d3g2603/)
+- [Crab-eating macaque pre-spliced RNA, RefSeq on T2T-MFA8v1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MFA8v1.1_RefSeq_prespliced_d3g2603/)
+- [Crab-eating macaque spliced RNA, RefSeq on T2T-MFA8v1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MFA8v1.1_RefSeq_spliced_d3g2603/)
+- [Marmoset pre-spliced RNA, RefSeq on calJac4, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/calJac4_RefSeq_prespliced_d3g2603/)
+- [Marmoset spliced RNA, RefSeq on calJac4, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/calJac4_RefSeq_spliced_d3g2603/)
+- [Rhesus pre-spliced RNA, RefSeq on T2T-MMU8v2.0, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MMU8v2.0_RefSeq_prespliced_d3g2603/)
+- [Rhesus spliced RNA, RefSeq on T2T-MMU8v2.0, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MMU8v2.0_RefSeq_spliced_d3g2603/)
+- [Rabbit pre-spliced RNA, RefSeq on mOryCun1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mOryCun1.1_RefSeq_prespliced_d3g2603/)
+- [Rabbit spliced RNA, RefSeq on mOryCun1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mOryCun1.1_RefSeq_spliced_d3g2603/)
+- [Human genome, GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38.p14_d3g2603/)
+- [Mouse genome, GRCm39/mm39, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mm39_d3g2603/)
+- [Rat genome, GRCr8, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/GRCr8_d3g2603/)
+- [Crab-eating macaque genome, T2T-MFA8v1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MFA8v1.1_d3g2603/)
+- [Marmoset genome, calJac4, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/calJac4_d3g2603/)
+- [Rhesus genome, T2T-MMU8v2.0, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/T2T-MMU8v2.0_d3g2603/)
+- [Rabbit genome, mOryCun1.1, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/mOryCun1.1_d3g2603/)
+
 #### [2026-03-03] Database updated
 
 - [DDBJ 139.0 (Sep, 2025)](https://GGGenome.dbcls.jp/ddbj139/)
