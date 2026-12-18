@@ -1,3 +1,18 @@
+#### [2026-12-18] Database added
+
+- [Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)](https://GGGenome.dbcls.jp/bosTau9/)
+- [Rat genome, Wellcome Sanger Institute mRatBN7.2/rn7 (Nov, 2020)](https://GGGenome.dbcls.jp/rn7/)
+- [Marmoset genome, Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)](https://GGGenome.dbcls.jp/calJac4/)
+- [Chimpanzee genome, University of Washington Clint_PTRv2/panTro6 (Jan, 2018)](https://GGGenome.dbcls.jp/panTro6/)
+- [Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)](https://GGGenome.dbcls.jp/galGal6/)
+
+#### [2026-12-18] Database updated
+
+- [GENCODE human release 50 (Jun, 2026)](https://GGGenome.dbcls.jp/GENCODE_50/)
+- [GENCODE mouse release M39 (Jun, 2026)](https://GGGenome.dbcls.jp/GENCODE_M39/)
+- [RefSeq 235 (May, 2026)](https://GGGenome.dbcls.jp/refseq235/)
+- [RefSeq 236 (Jul, 2026)](https://GGGenome.dbcls.jp/refseq236/)
+
 #### [2026-03-31] Database added
 
 - [Human pre-spliced RNA, RefSeq curated on GRCh38/hg38.p14, D3G 26.03 (Mar, 2026)](https://GGGenome.dbcls.jp/hg38_RefSeqCurated_prespliced_d3g2603/)
