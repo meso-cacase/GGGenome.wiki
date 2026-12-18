@@ -1,10 +1,18 @@
 #### [2026-12-18] Database added
 
 - [Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)](https://GGGenome.dbcls.jp/bosTau9/)
+- [Cow genome, ARS-UCD2.0 (Jul, 2023)](https://GGGenome.dbcls.jp/ARS-UCD2.0/)
 - [Rat genome, Wellcome Sanger Institute mRatBN7.2/rn7 (Nov, 2020)](https://GGGenome.dbcls.jp/rn7/)
 - [Marmoset genome, Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)](https://GGGenome.dbcls.jp/calJac4/)
 - [Chimpanzee genome, University of Washington Clint_PTRv2/panTro6 (Jan, 2018)](https://GGGenome.dbcls.jp/panTro6/)
 - [Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)](https://GGGenome.dbcls.jp/galGal6/)
+- [Chicken genome, bGalGal1.mat.broiler.GRCg7b (Jan, 2021)](https://GGGenome.dbcls.jp/GRCg7b/)
+- [Sheep genome, ARS-UI_Ramb_v2.0 (Feb, 2021)](https://GGGenome.dbcls.jp/ARS-UI_Ramb_v2.0/)
+- [Horse genome, EquCab3.0/equCab3 (Jan, 2018)](https://GGGenome.dbcls.jp/equCab3/)
+- [Horse genome, TB-T2T (Aug, 2024)](https://GGGenome.dbcls.jp/TB-T2T/)
+- [Solanum melongena genome, 67/3 v5 (Oct, 2025)](https://GGGenome.dbcls.jp/67_3_v5/)
+- [Solanum melongena genome, HQ-1315 v2.0](https://GGGenome.dbcls.jp/HQ-1315_v2.0/)
+- [Solanum melongena genome, Gui5 (Jan, 2026)](https://GGGenome.dbcls.jp/Gui5/)
 
 #### [2026-12-18] Database updated
 
