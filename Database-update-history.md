@@ -1,3 +1,18 @@
+#### [2026-12-20] Database added
+
+- [Nannochloropsis oceanica (LAMB2011) genome, ASM451948v1 (Mar, 2019)](https://GGGenome.dbcls.jp/ASM451948v1/)
+- [Reticulitermes speratus genome, Rspe_02 (Dec, 2021)](https://GGGenome.dbcls.jp/Rspe_02/)
+- [Tribolium castaneum genome, Tcas5.2 (Mar, 2016)](https://GGGenome.dbcls.jp/Tcas5.2/)
+- [Tribolium castaneum genome, icTriCast1.1 (Sep, 2023)](https://GGGenome.dbcls.jp/icTriCast1.1/)
+- [Thermobia domestica genome, izTheDome1.hap1.1 (Aug, 2024)](https://GGGenome.dbcls.jp/izTheDome1.hap1.1/)
+- [Teleogryllus occipitalis genome, Tocci_1.0 (Feb, 2020)](https://GGGenome.dbcls.jp/Tocci_1.0/)
+- [Copidosoma floridanum genome, Cflo_Japanese_pri (Oct, 2023)](https://GGGenome.dbcls.jp/Cflo_Japanese_pri/)
+- [Pig genome, Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0 (Jan, 2026)](https://GGGenome.dbcls.jp/Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0/)
+- [Pig genome, T2T-Sscrofa (Dec, 2025)](https://GGGenome.dbcls.jp/T2T-Sscrofa/)
+- [Rice (Nipponbare) genome, AGIS1.0 (Dec, 2023)](https://GGGenome.dbcls.jp/AGIS1.0/)
+- [Paroedura picta genome, Ppicta_v3.0 (Apr, 2025)](https://GGGenome.dbcls.jp/Ppicta_v3.0/)
+- [Santalum album genome, ASM4387381v1 (Oct, 2024)](https://GGGenome.dbcls.jp/ASM4387381v1/)
+
 #### [2026-12-18] Database added
 
 - [Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)](https://GGGenome.dbcls.jp/bosTau9/)
